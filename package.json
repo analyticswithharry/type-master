@@ -1,1 +1,20 @@
-{"name":"typing-master","version":"1.0.0","private":true,"scripts":{"start":"node local.js","icons":"node scripts/icons.js"},"dependencies":{"ws":"^8.18.0"},"engines":{"node":">=20"},"devDependencies":{"react":"^19.3.1","react-dom":"^19.3.1","react-icons":"^5.7.0"}}
+{
+  "name": "typing-master",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node local.js",
+    "icons": "node scripts/icons.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-icons": "^5.7.0"
+  }
+}
