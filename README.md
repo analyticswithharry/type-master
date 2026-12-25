@@ -22,34 +22,6 @@ HTML, CSS and JavaScript on the front end. Node.js and [ws](https://github.com/w
 
 You need Node.js 20 or newer.
 
-```bash
-npm install
-npm start
-```
-
-Open <http://localhost:3000>. Press `Ctrl+C` to stop the server.
-
-## <img src="docs/icons/rocket.svg" alt=""> Deploy to Vercel
-
-```bash
-npx vercel          # preview
-npx vercel --prod   # live site
-```
-
-## <img src="docs/icons/file-directory.svg" alt=""> Project structure
-
-```
-api/ws.js          WebSocket server and scoring
-lib/games.js       The 20 games and their descriptions
-public/index.html  Home and game screens
-public/app.js      Game logic in the browser
-public/guide.js    Keyboard and hand guide
-public/style.css   Design
-public/icons.js    Generated icons (do not edit by hand)
-scripts/icons.js   Builds public/icons.js
-local.js           Local web server
-```
-
 ## <img src="docs/icons/sync.svg" alt=""> How it works
 
 The browser connects to `/api/ws` and exchanges JSON messages.
