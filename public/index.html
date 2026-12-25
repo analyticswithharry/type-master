@@ -1,33 +1,45 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8"><meta name="color-scheme" content="light"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Typing Master</title><link rel="stylesheet" href="style.css">
 </head>
 <body>
-<nav><a href="#" class="logo"><i data-icon="FaKeyboard"></i> Typing Master</a><span id="status">Connecting…</span><button id="clear" class="ghost"><i data-icon="FaTrash"></i> Clear cache</button></nav>
+<nav><a href="#" class="logo"><i data-icon="FaKeyboard"></i> Typing Master</a><span class="mark">@analytics with harry™ 2026</span><span id="status">Connecting…</span><button id="clear" class="ghost"><i data-icon="FaTrash"></i> Clear cache</button></nav>
 <main id="home">
   <section class="hero">
-    <h1>Type faster. <em>Play to practise.</em></h1>
-    <p>Race a robot, battle a boss and catch falling words.</p>
-    <a class="btn" href="#game-0"><i data-icon="FaPlay"></i> Start typing</a>
-    <p id="summary"></p><p id="feed"></p>
+    <div>
+      <span class="chip">Typing school · 20 games</span>
+      <h1>Learn your <span class="stroke">keys.</span> <span class="accent">Type faster.</span></h1>
+      <p>Race a robot, battle a dragon and catch falling words. A colour guide shows which finger belongs on every key, so good habits start from your first round.</p>
+      <a class="btn" href="#game-0">Start typing</a>
+      <p id="summary"></p><p id="feed"></p>
+    </div>
+    <img src="https://images.pexels.com/photos/5474294/pexels-photo-5474294.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Hands typing on a laptop" onerror="this.remove()">
   </section>
+  <div class="ticker" aria-hidden="true"><div><span>Home row</span><span>Accuracy first</span><span>Ten fingers</span><span>Daily practice</span><span>Home row</span><span>Accuracy first</span><span>Ten fingers</span><span>Daily practice</span><span>Home row</span><span>Accuracy first</span><span>Ten fingers</span><span>Daily practice</span><span>Home row</span><span>Accuracy first</span><span>Ten fingers</span><span>Daily practice</span></div></div>
+  <h2>Choose your <span class="accent">game</span></h2>
+  <div class="tabs"><button class="ghost" data-filter="all">All games</button><button class="ghost" data-filter="race">Race</button><button class="ghost" data-filter="boss">Boss battle</button><button class="ghost" data-filter="fall">Falling words</button><button class="ghost" data-filter="classic">Classic</button></div>
   <div id="grid"></div>
-  <p>Photos from <a href="https://www.pexels.com">Pexels</a></p>
 </main>
 <main id="play" hidden>
-  <a href="#"><i data-icon="FaArrowLeft"></i> All games</a>
-  <h2 id="title"></h2><p id="desc"></p>
-  <div class="bar"><span id="stats"></span><span id="combo"></span></div>
+  <div class="top">
+    <a href="#"><i data-icon="FaArrowLeft"></i> All games</a>
+    <h2 id="title"></h2>
+    <button id="again" class="btn"><i data-icon="FaRotateRight"></i> New round (Esc)</button>
+    <button id="toggle" class="ghost">Hide hand guide</button>
+  </div>
+  <p id="desc"></p>
+  <div class="bar"><span id="stats"></span><span id="message" role="status"></span><span id="combo"></span></div>
+  <div class="track"><div id="progress"></div></div>
   <div id="arena"></div>
   <div id="text"></div>
-  <textarea id="input" rows="3" placeholder="Start typing here…" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+  <textarea id="input" rows="1" placeholder="Start typing here…" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
   <div id="keys"></div>
-  <p id="message" role="status"></p>
-  <button id="again" class="btn"><i data-icon="FaRotateRight"></i> New round</button>
 </main>
+<footer class="mark">@analytics with harry™ 2026</footer>
 <script src="icons.js"></script>
+<script src="guide.js"></script>
 <script src="app.js"></script>
 </body>
 </html>

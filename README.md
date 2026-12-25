@@ -15,7 +15,7 @@ Keep Fluid compute on (default for new projects).
 - api/ws.js  WebSocket backend: sends text, times you, calculates WPM.
 - local.js  runs both on your computer.
 
-"Clear cache" deletes your scores. On Vercel, a connection closes at the
+"Clear cache" deletes all saved data for this site and reloads it. On Vercel, a connection closes at the
 function time limit; the page reconnects and you start a new round.
 The online count and live feed only cover players on the same server instance.
 
