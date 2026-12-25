@@ -81,3 +81,22 @@ textarea{width:100%;color:var(--ink)}textarea:focus{outline:4px solid var(--yell
 .mark{font-weight:700;font-size:.8rem}
 footer{text-align:center;border-top:3px solid var(--ink);padding:16px;margin-top:32px}
 .playing footer{margin-top:4px;padding:6px;border-top-width:2px}
+/* Game and training screens fill exactly one screen */
+body.playing{height:100vh;height:100dvh;display:flex;flex-direction:column}
+body.playing>*{flex-shrink:0}
+body.playing #play{flex:1;min-height:0;display:flex;flex-direction:column;width:100%;max-width:1600px;margin:0 auto;padding:1vh 2vw}
+body.playing #play>*{flex-shrink:0}
+body.playing #play #text,body.playing #play textarea{font-size:clamp(1rem,3vh,1.9rem)}
+body.playing #play #keys{flex:1 1 0;min-height:0;grid-template-columns:minmax(0,1fr) minmax(0,4fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);gap:0 1vw}
+body.playing #play #keys .board{height:100%;max-height:460px;min-height:0;display:flex;flex-direction:column;gap:.6vh}
+body.playing #play #keys .row{flex:1;min-height:0;margin:0}
+body.playing #play #keys .board b{display:grid;place-items:center;height:100%;line-height:1;flex:0 1 6.8%;font-size:clamp(.65rem,2vh,1.15rem);overflow:hidden}
+body.playing #play #keys .board b.shift{flex-basis:13%}
+body.playing #play #keys .board b.space{flex-basis:40%}
+body.playing #keys .hand{max-height:100%;min-height:0}
+body.playing footer{margin:0;padding:4px;font-size:.7rem}
+.playing .drills{flex-wrap:nowrap;overflow-x:auto;padding:0 4px 5px 0}
+.playing .drills button{white-space:nowrap;padding:6px 10px;font-size:.72rem;box-shadow:2px 2px 0 var(--ink)}
+.playing #clock{line-height:1.2}
+@media(max-width:800px){body.playing #play #keys{grid-template-columns:minmax(0,1fr)}body.playing #play #keys .board{grid-column:1;max-height:240px}body.playing #play #keys .hand{display:none}body.playing #play #keys .row{gap:2px}.playing .top{gap:6px}.playing .top h2{font-size:1rem}}
+@media(max-height:680px){body.playing #play #desc{display:none}body.playing #play .bar{margin:0;font-size:.9rem}.playing #clock{font-size:1.1rem}}
