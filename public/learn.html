@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="color-scheme" content="light"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typing training | Typing Master</title><link rel="stylesheet" href="style.css">
+<style>#list h1{font-size:clamp(2rem,5vw,3.5rem);text-transform:uppercase}#grid .card{padding:16px;cursor:pointer}#grid h3{text-transform:uppercase;font-size:1.05rem;margin:0}#grid p{font-size:.85rem}.drills{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0}.drills .on{background:var(--ink);color:#fff}#length{font:inherit;border:var(--line);padding:4px 8px;margin-left:8px}#clock{font-size:1.6rem;font-variant-numeric:tabular-nums}</style>
+</head>
+<body>
+<nav><a href="index.html" class="logo">Typing Master</a><span class="mark">@analytics with harry™ 2026</span><a href="index.html">Games</a></nav>
+<main id="list">
+  <h1>Typing training</h1>
+  <p>Work through 20 chapters in order. Each is a timed session in five parts, lasting 5 or 10 minutes. A part counts as passed when its time runs out with at least 90% accuracy.</p>
+  <p><label>Session length <select id="length"><option value="0.5">5 minutes</option><option value="1">10 minutes</option></select></label></p>
+  <p id="done"></p>
+  <div id="grid"></div>
+</main>
+<main id="play" hidden>
+  <div class="top"><a href="#">All chapters</a><h2 id="title"></h2><button id="again" class="ghost">Restart (Esc)</button><button id="pause" class="ghost">Pause</button><button id="next" class="btn">Next part</button></div>
+  <p id="desc"></p>
+  <div class="drills" id="drills"></div>
+  <div class="bar"><span id="clock" role="timer"></span><span id="stats"></span><span id="message" role="status"></span></div>
+  <div class="track"><div id="progress"></div></div>
+  <div id="text"></div>
+  <textarea id="input" rows="1" aria-label="Type the drill" placeholder="Start typing here…" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+  <div id="keys"></div>
+</main>
+<footer class="mark">@analytics with harry™ 2026</footer>
+<script src="guide.js"></script><script src="lessons.js"></script><script src="learn.js"></script>
+</body>
+</html>
