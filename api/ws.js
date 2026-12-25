@@ -6,11 +6,20 @@ const server = http.createServer((req, res) => {
   if (server.handler) return server.handler(req, res);
   res.writeHead(426).end("WebSocket only");
 });
+
+// websites allowed to connect, besides this server itself
+const allowed = [
+  "https://www.analyticswithharry.com",
+  "https://analyticswithharry.com",
+  "null", // downloaded file or sandboxed frame
+];
+
 const wss = new WebSocketServer({
   server,
   maxPayload: 8192,
   verifyClient: ({ origin, req }) => {
-    try { return !origin || new URL(origin).host === req.headers.host; } catch { return false; }
+    if (!origin || allowed.includes(origin)) return true;
+    try { return new URL(origin).host === req.headers.host; } catch { return false; }
   },
 });
 
