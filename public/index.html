@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Typing Master</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="#" class="logo"><i data-icon="FaKeyboard"></i> Typing Master</a><span id="status">Connecting…</span><button id="clear" class="ghost"><i data-icon="FaTrash"></i> Clear cache</button></nav>
+<main id="home">
+  <section class="hero">
+    <h1>Type faster. <em>Play to practise.</em></h1>
+    <p>Race a robot, battle a boss and catch falling words.</p>
+    <a class="btn" href="#game-0"><i data-icon="FaPlay"></i> Start typing</a>
+    <p id="summary"></p><p id="feed"></p>
+  </section>
+  <div id="grid"></div>
+  <p>Photos from <a href="https://www.pexels.com">Pexels</a></p>
+</main>
+<main id="play" hidden>
+  <a href="#"><i data-icon="FaArrowLeft"></i> All games</a>
+  <h2 id="title"></h2><p id="desc"></p>
+  <div class="bar"><span id="stats"></span><span id="combo"></span></div>
+  <div id="arena"></div>
+  <div id="text"></div>
+  <textarea id="input" rows="3" placeholder="Start typing here…" spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off"></textarea>
+  <div id="keys"></div>
+  <p id="message" role="status"></p>
+  <button id="again" class="btn"><i data-icon="FaRotateRight"></i> New round</button>
+</main>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
